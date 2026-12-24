@@ -11,4 +11,6 @@ for i in range(n):
     
 for i in numbers:
     rev=[i]+rev
+
+# rev=numbers[::-1]
 print(rev)
